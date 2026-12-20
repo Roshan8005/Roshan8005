@@ -1,28 +1,25 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Roshan%20Kumar%20Sah&fontSize=60&fontAlign=50&fontAlignY=40&desc=Architect%20of%20the%20RGAI%20Sovereign%20Matrix&descAlign=50&descAlignY=65" />
-</div>
+# Roshan Kumar Sah
 
-<h1 align="center">Welcome to the future of Edge AI & Medical Intelligence</h1>
+**Software Engineer & AI Researcher (`@Roshan8005`) — Bengaluru, Karnataka, India**
 
-### ?? About Me
-I am the creator of the **RGAI Ecosystem** ( Valuation Architecture) � a decentralized, offline-first edge compute framework designed for autonomous hospital grids, clinical imaging, and secure AI swarms.
-
-### ?? Core RGAI Technologies
-| Repository | Description | Status |
-|---|---|---|
-| ?? [**RGAI-Sovereign-Matrix**](https://github.com/Roshan8005/RGAI-Sovereign-Matrix) | The master mesh orchestrator for edge nodes. | AGPLv3 Stable |
-| ??? [**RGAI-1_Vedic_Kernel**](https://github.com/Roshan8005/RGAI-1_Vedic_Kernel) | Multi-modal core logic processing model. | Active |
-| ?? [**DIGITALVERSE**](https://github.com/Roshan8005/DIGITALVERSE) | The React 3D Digital Twin visualization platform. | Production |
-| ?? [**wallet-contract**](https://github.com/Roshan8005/wallet-contract) | TON Blockchain smart contracts for decentralized node incentivization. | Audited |
-
-### ??? Languages and Tools
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,react,nextjs,python,pytorch,c,cpp,solidity,rust,docker,gcp,linux,bash" />
-  </a>
-</p>
+Building **Local-First AI**, **Neuro-Symbolic Reasoning**, **Clinical Medical Imaging (Radiology)** tools, and **Open-Source Desktop Software**.
 
 ---
-<div align="center">
-  <i>"Centralization is a vulnerability. The swarm is immortal."</i>
-</div>
+
+## Featured Open-Source Projects
+
+### [Lightbringer Browser](https://github.com/Roshan8005/LIGHTBRINGER-BROWSER)
+An independent, privacy-focused Windows desktop web browser built on **.NET 10 LTS**, **WPF**, **WebView2 Evergreen**, **SQLite**, and **Velopack**—featuring isolated profiles, ephemeral private browsing, workspaces, and crash recovery.
+
+### [Common-Sense-AI](https://github.com/Roshan8005/Common-Sense-AI)
+A neuro-symbolic causal reasoning framework (**Special Sense AI**) combining multi-modal perception (*Manas*), symbolic discernment (*Buddhi-Gate*), and structured safety knowledge (*Chitta-Store*) for medical imaging and high-stakes decision systems.
+
+---
+
+## Connect
+
+- **Portfolio:** [https://roshan8005.github.io](https://roshan8005.github.io)
+- **GitHub:** [https://github.com/Roshan8005](https://github.com/Roshan8005)
+- **LinkedIn:** [https://www.linkedin.com/in/roshan-sah-4b1372237/](https://www.linkedin.com/in/roshan-sah-4b1372237/)
+- **X (Twitter):** [https://x.com/RoshanS58325](https://x.com/RoshanS58325)
+- **Reddit:** [https://www.reddit.com/user/Rough_Ad_3802/](https://www.reddit.com/user/Rough_Ad_3802/)
