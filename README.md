@@ -1,8 +1,9 @@
 # Roshan Kumar Sah
 
-**Software Engineer & AI Researcher (`@Roshan8005`) — Bengaluru, Karnataka, India**
+**Radiologist · Independent Developer & AI Builder (`@Roshan8005`)**
+Bengaluru, Karnataka, India
 
-Building **Local-First AI**, **Neuro-Symbolic Reasoning**, **Clinical Medical Imaging (Radiology)** tools, and **Open-Source Desktop Software**.
+I work in clinical radiology and medical imaging. Outside of work, I enjoy building practical software, open-source tools, and local-first AI projects.
 
 ---
 
