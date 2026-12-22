@@ -20,7 +20,7 @@ I work in clinical radiology and medical imaging. Outside of work, I independent
 
 | Project | Status | Description |
 |---|---|---|
-| **[RADIOS-Ai](https://github.com/Roshan8005/RADIOS-Ai)** | [![CI](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml) | AI-assisted radiology reporting workspace built with React 19, TypeScript, Vite, and Tailwind CSS. |
+| **[RADIOS-Ai](https://github.com/Roshan8005/RADIOS-Ai)** | [![CI](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml/badge.svg)](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/ci.yml) [![Deploy Pages](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Roshan8005/RADIOS-Ai/actions/workflows/deploy-pages.yml) | AI-assisted radiology reporting workspace prototype ([Live Demo](https://roshan8005.github.io/RADIOS-Ai/)) built with React 19, TypeScript, Vite, and Tailwind CSS. |
 | **[wholebody-retrospective-engine](https://github.com/Roshan8005/wholebody-retrospective-engine)** | `Concept` | Lightweight volumetric reconstruction concept using ternary spatial gating for multi-window DICOM views (Brain, Thorax, Spine, Knee). |
 | **[RGAI-Sovereign-Matrix](https://github.com/Roshan8005/RGAI-Sovereign-Matrix)** | [![CI](https://github.com/Roshan8005/RGAI-Sovereign-Matrix/actions/workflows/ci.yml/badge.svg)](https://github.com/Roshan8005/RGAI-Sovereign-Matrix/actions/workflows/ci.yml) | Decentralized, offline-first edge-AI triage framework (`AGPL-3.0`) with local DICOM anonymization and encrypted intranet transport. |
 
