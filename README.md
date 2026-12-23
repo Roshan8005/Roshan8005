@@ -33,7 +33,7 @@ I work in clinical radiology and medical imaging. Outside of work, I independent
 
 ---
 
-#### SPECIAL-SENSE-AI Downloads (`v1.1.0`)
+#### SPECIAL-SENSE-AI Downloads (`v2.0.0`)
 
 | Platform | Package / Format | Link | Notes |
 | --- | --- | --- | --- |
